@@ -1,69 +1,33 @@
 import { useCallback, useEffect, useState } from 'react'
-import Button from '../components/Button'
-import ClickCount from '../components/ClickCount'
 import styles from '../styles/home.module.css'
-
-function throwError() {
-  console.log(
-    // The function body() is not defined
-    document.body()
-  )
-}
+import Image from 'next/image'
 
 function Home() {
-  const [count, setCount] = useState(0)
-  const increment = useCallback(() => {
-    setCount((v) => v + 1)
-  }, [setCount])
-
-  useEffect(() => {
-    const r = setInterval(() => {
-      increment()
-    }, 1000)
-
-    return () => {
-      clearInterval(r)
-    }
-  }, [increment])
-
   return (
     <main className={styles.main}>
-      <h1>Fast Refresh Demo</h1>
-      <p>
-        Fast Refresh is a Next.js feature that gives you instantaneous feedback
-        on edits made to your React components, without ever losing component
-        state.
-      </p>
-      <hr className={styles.hr} />
-      <div>
-        <p>
-          Auto incrementing value. The counter won't reset after edits or if
-          there are errors.
-        </p>
-        <p>Current value: {count}</p>
-      </div>
-      <hr className={styles.hr} />
-      <div>
-        <p>Component with state.</p>
-        <ClickCount />
-      </div>
-      <hr className={styles.hr} />
-      <div>
-        <p>
-          The button below will throw 2 errors. You'll see the error overlay to
-          let you know about the errors but it won't break the page or reset
-          your state.
-        </p>
-        <Button
-          onClick={(e) => {
-            setTimeout(() => document.parentNode(), 0)
-            throwError()
-          }}
-        >
-          Throw an Error
-        </Button>
-      </div>
-      <hr className={styles.hr} />
+      <table border="0">
+        <tr>
+	        <td valign="top">
+  	        <Image src="/images/patrick_kling.jpg" alt="a picture of Patrick Kling" width="500" height="750" border="0"/>
+	        </td>
+	        <td>
+	          &nbsp;&nbsp;&nbsp;
+	        </td>
+	        <td>
+  	        <h1>Patrick Kling</h1>
+	          <p><a href="mailto:patrick.kling@gmail.com">patrick.kling@gmail.com</a></p>
+	          <p></p>
+	          <p>
+	            I am a software engineering manager at <a href="http://www.google.com/">Google</a>, where I work on <a href="https://cloud.google.com/health/">Cloud Healthcare &amp; Life Sciences</a>.
+	          </p>
+	          <p>
+	            Previously, I was a PhD student in the <a href="http://db.uwaterloo.ca/">Database Research Group</a> at the <a href="http://www.uwaterloo.ca/">University of Waterloo</a> under the supervision of <a href="http://www.cs.uwaterloo.ca/~tozsu/">M. Tamer &Ouml;zsu</a>.
+	          </p>
+	          <p></p>
+	          <p><a href="http://ca.linkedin.com/in/pkling">My profile on LinkedIn</a></p>
+	       </td>
+         </tr>
+     </table>
     </main>
   )
 }
