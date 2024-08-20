@@ -17,7 +17,7 @@ function Home() {
 	          <p><a href="mailto:patrick.kling@gmail.com">patrick.kling@gmail.com</a></p>
 	          <p></p>
 	          <p>
-	            I am a software engineering manager at <a href="http://www.google.com/">Google</a>, where I lead the <a href="https://cloud.google.com/health/">Cloud Healthcare &amp; Life Sciences</a> engineering team (part of <a href="https://cloud.google.com">Google Cloud</a>).
+	            I am a software engineering director at <a href="http://www.google.com/">Google</a>, where I lead the <a href="https://cloud.google.com/health/">Cloud Healthcare &amp; Life Sciences</a> engineering team (part of <a href="https://cloud.google.com">Google Cloud</a>).
 	          </p>
 	          <p>
 	            Previously, I was a PhD student in the Database Research Group at the <a href="http://www.uwaterloo.ca/">University of Waterloo</a> under the supervision of <a href="http://www.cs.uwaterloo.ca/~tozsu/">M. Tamer &Ouml;zsu</a>.
