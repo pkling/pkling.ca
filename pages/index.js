@@ -23,7 +23,7 @@ function Home() {
 	            Previously, I was a PhD student in the Database Research Group at the <a href="http://www.uwaterloo.ca/">University of Waterloo</a> under the supervision of <a href="http://www.cs.uwaterloo.ca/~tozsu/">M. Tamer &Ouml;zsu</a>.
 	          </p>
 	          <p></p>
-	          <p><a href="http://ca.linkedin.com/in/pkling">My profile on LinkedIn</a></p>
+	          <p><a href="http://ca.linkedin.com/in/pkling">My LinkedIn profile</a></p>
 	       </td>
          </tr>
      </table>
