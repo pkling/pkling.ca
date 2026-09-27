@@ -65,7 +65,7 @@ export const experience = [
     url: 'https://cloud.google.com',
     location: 'Waterloo, Ontario',
     summary:
-      'Built and led engineering organizations of up to 65 engineers, including Forward Deployed Engineering in Google Cloud’s Applied AI group.',
+      'Built and led engineering organizations of up to 75 engineers, including Forward Deployed Engineering in Google Cloud’s Applied AI group.',
     roles: [
       {
         title: 'Software Engineering Director',
