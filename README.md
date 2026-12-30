@@ -1,9 +1,11 @@
 # pkling.ca personal web page
 
-Just edit in a github codespace and commit changes. Changes are automatically deployed to Vercel.
+Plain HTML and CSS, with no build step. Edit `index.html` or `style.css` and commit to `main`. GitHub Pages deploys changes automatically.
 
-To run this application locally (not generally needed):
+To preview locally (not generally needed):
 
 ```
-npm run dev
+python3 -m http.server
 ```
+
+`CNAME` sets the custom domain, and `.nojekyll` tells GitHub Pages to serve the files as they are.
