@@ -1,29 +1,146 @@
-body {
-  font-family: 'SF Pro Text', 'SF Pro Icons', 'Helvetica Neue', 'Helvetica',
-    'Arial', sans-serif;
-  margin: 0 auto;
-  font-size: 16px;
-  line-height: 1.65;
-  word-break: break-word;
-  font-kerning: auto;
-  font-variant: normal;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-  text-rendering: optimizeLegibility;
+@font-face {
+  font-family: 'Instrument Sans';
+  src: url('/fonts/instrument-sans.woff2') format('woff2');
+  font-weight: 400 700;
+  font-display: swap;
 }
 
-main {
-  padding: 20px 20px 60px;
-  max-width: 680px;
-  margin: 0 auto;
+:root {
+  color-scheme: light dark;
+  --bg: #fff;
+  --ink: #0e1a2e;
+  --muted: #55627a;
+  --line: #d5dce8;
+  --accent: #1f56b8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c1526;
+    --ink: #edf2fa;
+    --muted: #9eacc4;
+    --line: #2a3853;
+    --accent: #8db8ff;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 17px/1.6 'Instrument Sans', system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
 }
 
 .photo {
-  vertical-align: top;
+  display: block;
+  width: 100%;
+  height: min(100vw, 56vh);
+  object-fit: cover;
+  object-position: 50% 22%;
 }
 
-.photo img {
+main {
+  padding: 36px max(24px, 6vw) 48px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(40px, 5.5vw, 76px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -0.03em;
+}
+
+.lead {
+  max-width: 34em;
+  margin: 24px 0 0;
+  font-size: clamp(19px, 1.6vw, 23px);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+section {
+  margin-top: 32px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+
+h2 {
+  margin: 0 0 8px;
+  color: var(--muted);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+section p {
+  max-width: 36em;
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+li a {
   display: inline-block;
-  max-width: 100%;
-  height: auto;
+  padding: 8px 0;
+}
+
+a {
+  color: var(--accent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  text-decoration-thickness: 2px;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* Wide screens: the photo fills the left side and stays put while text scrolls. */
+@media (min-width: 760px) {
+  body {
+    display: grid;
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  }
+
+  .photo {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+  }
+
+  main {
+    align-self: center;
+    max-width: 860px;
+    padding: 56px clamp(36px, 6vw, 104px);
+  }
+
+  section {
+    display: grid;
+    grid-template-columns: 7em minmax(0, 1fr);
+    margin-top: 40px;
+    padding-top: 24px;
+  }
+
+  h2 {
+    margin: 0;
+    line-height: 1.7;
+  }
+
+  li:first-child a {
+    padding-top: 0;
+  }
 }
