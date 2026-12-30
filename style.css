@@ -82,13 +82,48 @@ section p {
   margin: 0;
 }
 
-ul {
+.intro {
+  max-width: 36em;
+  margin: 16px 0 0;
+}
+
+.entries,
+.links {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-li a {
+.entries li + li {
+  margin-top: 28px;
+}
+
+h3 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+section .role {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 24px;
+  max-width: none;
+  font-weight: 500;
+}
+
+section p + .role {
+  margin-top: 16px;
+}
+
+.role span {
+  color: var(--muted);
+  font-weight: 400;
+}
+
+.links a {
   display: inline-block;
   padding: 8px 0;
 }
@@ -128,6 +163,10 @@ a:focus-visible {
     padding: 56px clamp(36px, 6vw, 104px);
   }
 
+}
+
+/* Room for section labels beside their content. */
+@media (min-width: 1040px) {
   section {
     display: grid;
     grid-template-columns: 7em minmax(0, 1fr);
@@ -140,7 +179,7 @@ a:focus-visible {
     line-height: 1.7;
   }
 
-  li:first-child a {
+  .links li:first-child a {
     padding-top: 0;
   }
 }
